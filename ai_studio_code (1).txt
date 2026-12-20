@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "Daily Expense Tracker",
+  "short_name": "Expenses",
+  "description": "Mobile daily spending, master budget, AI insights, and monthly/yearly expense tracker",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
